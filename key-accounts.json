@@ -1,0 +1,43 @@
+{
+  "accounts": [
+    {
+      "handle": "Kick_Champ",
+      "role": "Looksmaxxing tabloid news / clip aggregator",
+      "psl_tier": "Media / Narrator",
+      "description": "Hyperbolic news coverage of looksmaxxing drama, World War Mog epicenter",
+      "style": "ALL CAPS emphasis, clickbait headlines, heavy emoji (👀😳‼️👑)",
+      "last_major_event": "World War Mog declaration (Feb 14, 2026)",
+      "reliability": "Intentionally unreliable / satirical"
+    },
+    {
+      "handle": "Clavicular",
+      "real_name": "Braden Peters",
+      "age": 19,
+      "role": "Protagonist / looksmaxxing influencer",
+      "psl_tier": "High PSL (unknown exact ranking)",
+      "description": "Aesthetic obsessed, extreme jawline focus, frame-mogged at ASU frat party",
+      "major_event": "Frame Apocalypse - brutally mogged by Varis Gilaj (Feb 5, 2026)",
+      "status": "Seeking revenge via Androgenic"
+    },
+    {
+      "handle": "Varis Gilaj",
+      "role": "ASU Frat Leader / villain",
+      "height": "6'4\"",
+      "psl_tier": "Ultimate chad",
+      "description": "Massive fitness influencer, frame-mogged Clavicular in viral selfie",
+      "major_event": "Frame Apocalypse - defeated Clavicular (Feb 5, 2026)",
+      "status": "Refusing peace treaties, evading Androgenic search"
+    },
+    {
+      "handle": "Androgenic",
+      "nationality": "Australian",
+      "height": "6'6\"",
+      "psl_tier": "#2 ranked CHAD",
+      "description": "Tera-Chad, Clavicular's ally, flew to America for Mog-Off",
+      "major_event": "Landed in America to hunt Varis (Feb 12, 2026)",
+      "status": "Actively searching, analyzing Varis's steroid/peptide cycles"
+    }
+  ],
+  "last_updated": "2026-02-21T22:47:00Z",
+  "data_source": "Gemini web research + Kick_Champ"
+}
